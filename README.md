@@ -50,15 +50,3 @@
 
 ---
 
-## ⚡ Project
-**PARS – Package Analysis System**  
-- Full-stack app (React + FastAPI)  
-- OCR (PyTesseract) + LLM-based refinement  
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lekshman15&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lekshman15&theme=tokyonight" height="150"/>
-</p>
