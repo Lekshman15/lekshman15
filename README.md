@@ -50,7 +50,3 @@
 
 ---
 
-## ⚡ Project
-**PARS – Package Analysis System**  
-- Full-stack app (React + FastAPI)  
-- OCR (PyTesseract) + LLM-based refinement  
