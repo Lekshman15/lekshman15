@@ -29,7 +29,7 @@
 ---
 
 ## 🎓 Education
-- Shiv Nadar University, Chennai – B.Tech CSE (Cyber Security), GPA: 8.2  
+- Shiv Nadar University, Chennai – B.Tech CSE (Cyber Security)
 
 ---
 
