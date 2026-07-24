@@ -42,4 +42,13 @@
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark)
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lekshman15&show_icons=true&theme=github_dark&hide_border=true&cache_seconds=0" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lekshman15&layout=compact&theme=github_dark&hide_border=true&cache_seconds=0" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lekshman15&theme=github-dark&hide_border=true"/>
+</p>
