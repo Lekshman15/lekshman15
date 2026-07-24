@@ -42,11 +42,4 @@
 
 ---
 
-## 💼 Experience
-**UPS, Chennai – ML Intern**  
-- Built ML system for damaged label recovery (OCR + LLMs)  
-- Improved package routing accuracy  
-- Worked with real-world logistics data  
-
----
-
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark)
